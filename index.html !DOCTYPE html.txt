@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Lake HS FFA Trap Shooting Team</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f5f5;
+            color: #222;
+        }
+        header {
+            background: #b30000;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        section {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+        h2 {
+            color: #b30000;
+        }
+        .signup-button {
+            display: block;
+            width: 250px;
+            margin: 30px auto;
+            padding: 15px;
+            background: #b30000;
+            color: white;
+            text-align: center;
+            font-size: 18px;
+            border-radius: 8px;
+            text-decoration: none;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Medical Lake HS FFA Trap Shooting Team</h1>
+    <p>Learn firearm safety, marksmanship, and teamwork in a supportive environment.</p>
+</header>
+
+<section>
+    <h2>About the Program</h2>
+    <p>
+        Trap shooting is a precision‑based sport that builds focus, discipline, and confidence.
+        Students learn firearm safety, responsible handling, and marksmanship fundamentals in a
+        structured, supportive environment. Our team practices locally and competes in friendly,
+        school‑based events throughout the season. No prior experience is required — we welcome
+        beginners and experienced shooters alike. Students must be enrolled in an FFA‑qualifying
+        agricultural education class to participate.
+    </p>
+</section>
+
+<section>
+    <h2>Eligibility</h2>
+    <ul>
+        <li>Open to Medical Lake High School students in <strong>grades 9–12</strong></li>
+        <li>Must be enrolled in an <strong>FFA‑qualifying agricultural education class</strong></li>
+        <li>No previous shooting experience required</li>
+        <li>All equipment and safety gear provided</li>
+    </ul>
+</section>
+
+<section>
+    <h2>What Students Gain</h2>
+    <ul>
+        <li>Safe, hands‑on training in shotgun sports</li>
+        <li>Confidence, discipline, and focus</li>
+        <li>Team camaraderie and leadership opportunities</li>
+        <li>Skills that translate into lifelong outdoor recreation and responsibility</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Season Information</h2>
+    <p>
+        Our program runs during the school year with practices held locally. Winter‑season details
+        have been removed, as our schedule is now based on school‑year participation and local
+        availability.
+    </p>
+</section>
+
+<section>
+    <h2>Sign Up</h2>
+    <p>Students and parents can submit their contact information using the form below:</p>
+    <a class="signup-button" href="YOUR_GOOGLE_FORM_LINK_HERE" target="_blank">Sign Up Here</a>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <p><strong>Nicole Merrick</strong><br>
+    509‑993‑9040<br>
+    Your Hotmail Email</p>
+</section>
+
+<footer>
+    <p>Medical Lake High School FFA • Trap Shooting Team</p>
+</footer>
+
+</body>
+</html>
+Sent from my T-Mobile 5G Device
+Get Outlook for Android
